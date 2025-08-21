@@ -1,0 +1,151 @@
+body{
+  background-color: rgb(180, 174, 174);
+  font-family: "Inter", sans-serif;
+}
+
+*{
+  margin: 0px;
+}
+
+form{
+  margin-top: 200px;
+  background-color: rgb(255, 255, 255);
+  padding: 50px;
+  border-radius: 12px;
+  width: 280px;
+  margin-left: 200px;
+}
+
+h1{
+  padding: 10px;
+  text-align: center;
+  background-color: rgb(240, 35, 120);
+  border: 2px solid;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+h3{
+  text-align: center;
+  font-size: 1.7rem;
+  margin-bottom: 8px;
+}
+
+input{
+  width: 80%;
+  margin: 8px;
+  padding: 8px;
+  border-radius: 10px;
+  border: 2px solid ;
+}
+label{
+  display: flex;
+  margin: 10px;
+  margin-left: 70px;
+}
+
+form button{
+  margin-top: 10px;
+  margin-left: 60px;
+}
+
+button{
+  width: 50%;
+  margin-left: 34px;
+  background-color:  rgb(240, 35, 120);
+  padding: 8px;
+  border-radius: 10px;
+  transition: all 1s;
+}
+
+a{
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-size: 17px;
+}
+
+button:hover{
+  background-color: rgb(255, 255, 255);
+  color: black;
+}
+
+.gerenciador{
+  background-color: rgb(255, 255, 255);
+  padding: 50px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.emprestimos{
+  background-color: rgb(255, 255, 255);
+  padding: 50px;
+  border-radius: 8px;
+  text-align: center;
+}
+.caixa {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px; 
+  margin-top: 20px;
+}
+
+.caixa h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.card {
+  background: linear-gradient(145deg, #ffffff, #f9fafb); 
+  border-radius: 16px;
+  border: 1px solid #e5e7eb; 
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.06);
+  padding: 40px 25px;
+  width: 300px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card p {
+  font-size: 1rem;
+  color: #475569;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.card h3 {
+  text-align: center;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.card button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgb(240, 35, 120); 
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 50px;
+  margin-top: 20px;
+  color: white;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.card button:hover {
+  background-color: #ffffff;
+  border: 2px solid rgb(240, 35, 120);
+  transform: scale(1.05);
+}
+
+.card a {
+  text-decoration: none;
+  color: #0f172a;
+  display: block;
+}
